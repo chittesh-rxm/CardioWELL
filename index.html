@@ -764,7 +764,7 @@
 
           <h2>Health & lifestyle assessment</h2>
 
-          <p>Fields marked optional can be left blank if you do not know the value.</p>
+          <p>All fields in this assessment are mandatory. Select or enter a response for every field before continuing.</p>
 
         </div>
 
@@ -778,15 +778,15 @@
 
               <div class="field"><label for="age">Age (years) *</label><input id="age" type="number" min="18" max="60" required placeholder="e.g. 24" /><div class="hint">Prototype intended for adults aged 18–60.</div></div>
 
-              <div class="field"><label for="sex">Sex (for research context)</label><select id="sex"><option value="">Prefer not to say / not recorded</option><option value="female">Female</option><option value="male">Male</option><option value="other">Another identity</option></select></div>
+              <div class="field"><label for="sex">Sex (for research context)</label><select id="sex" required><option value="" selected disabled>Select one option</option><option value="">Prefer not to say / not recorded</option><option value="female">Female</option><option value="male">Male</option><option value="other">Another identity</option></select></div>
 
               <div class="field"><label for="height">Height (cm) *</label><input id="height" type="number" min="100" max="230" step="0.1" required placeholder="e.g. 170" /></div>
 
               <div class="field"><label for="weight">Weight (kg) *</label><input id="weight" type="number" min="25" max="300" step="0.1" required placeholder="e.g. 68" /></div>
 
-              <div class="field"><label for="waist">Waist circumference (cm)</label><input id="waist" type="number" min="30" max="220" step="0.1" placeholder="Optional" /></div>
+              <div class="field"><label for="waist">Waist circumference (cm)</label><input required id="waist" type="number" min="30" max="220" step="0.1" placeholder="Enter value" /></div>
 
-              <div class="field"><label for="family">Family history of diabetes or early heart disease</label><select id="family"><option value="0">No / unknown</option><option value="1">Yes</option></select></div>
+              <div class="field"><label for="family">Family history of diabetes or early heart disease</label><select id="family" required><option value="" selected disabled>Select one option</option><option value="0">No / unknown</option><option value="1">Yes</option></select></div>
 
             </div>
 
@@ -800,19 +800,19 @@
 
             <div class="fields">
 
-              <div class="field"><label for="activity">Physical activity</label><select id="activity"><option value="0">150+ min/week moderate activity</option><option value="1">Some, but under 150 min/week</option><option value="2">Mostly inactive</option></select></div>
+              <div class="field"><label for="activity">Physical activity</label><select id="activity" required><option value="" selected disabled>Select one option</option><option value="0">150+ min/week moderate activity</option><option value="1">Some, but under 150 min/week</option><option value="2">Mostly inactive</option></select></div>
 
-              <div class="field"><label for="diet">Fruit/vegetable intake</label><select id="diet"><option value="0">Most days, several servings</option><option value="1">About 1 serving/day</option><option value="2">Rarely</option></select></div>
+              <div class="field"><label for="diet">Fruit/vegetable intake</label><select id="diet" required><option value="" selected disabled>Select one option</option><option value="0">Most days, several servings</option><option value="1">About 1 serving/day</option><option value="2">Rarely</option></select></div>
 
-              <div class="field"><label for="sleep">Typical sleep per night</label><select id="sleep"><option value="0">7–9 hours</option><option value="1">Usually under 7 hours</option><option value="2">Usually over 9 hours</option></select></div>
+              <div class="field"><label for="sleep">Typical sleep per night</label><select id="sleep" required><option value="" selected disabled>Select one option</option><option value="0">7–9 hours</option><option value="1">Usually under 7 hours</option><option value="2">Usually over 9 hours</option></select></div>
 
-              <div class="field"><label for="tobacco">Tobacco use</label><select id="tobacco"><option value="0">No</option><option value="1">Yes</option></select></div>
+              <div class="field"><label for="tobacco">Tobacco use</label><select id="tobacco" required><option value="" selected disabled>Select one option</option><option value="0">No</option><option value="1">Yes</option></select></div>
 
-              <div class="field"><label for="profession">Profession *</label><select id="profession" required><option value="" selected disabled>Select one option</option><option value="student">Student</option><option value="working">Working</option><option value="unemployed">Unemployed</option><option value="others">Others</option></select></div>
+              <div class="field"><label for="profession">Profession *</label><select id="profession" required><option value="" selected disabled>Select one option</option><option value="" selected disabled>Select one option</option><option value="student">Student</option><option value="working">Working</option><option value="unemployed">Unemployed</option><option value="others">Others</option></select></div>
 
-              <div class="field"><label for="screenTime">Daily screen time *</label><select id="screenTime" required><option value="" selected disabled>Select one option</option><option value="under3">Less than 3 hours</option><option value="3to6">3–6 hours</option><option value="over6">More than 6 hours</option></select></div>
+              <div class="field"><label for="screenTime">Daily screen time *</label><select id="screenTime" required><option value="" selected disabled>Select one option</option><option value="" selected disabled>Select one option</option><option value="under3">Less than 3 hours</option><option value="3to6">3–6 hours</option><option value="over6">More than 6 hours</option></select></div>
 
-              <div class="field"><label for="alcohol">Do you consume alcohol? *</label><select id="alcohol" required><option value="" selected disabled>Select one option</option><option value="yes">Yes</option><option value="no">No</option></select></div>
+              <div class="field"><label for="alcohol">Do you consume alcohol? *</label><select id="alcohol" required><option value="" selected disabled>Select one option</option><option value="" selected disabled>Select one option</option><option value="yes">Yes</option><option value="no">No</option></select></div>
 
             </div>
 
@@ -822,21 +822,21 @@
 
           <fieldset>
 
-            <legend>03 · Measurements (if available)</legend>
+            <legend>03 · Measurements</legend>
 
             <div class="fields">
 
-              <div class="field"><label for="sbp">Systolic blood pressure (mmHg)</label><input id="sbp" type="number" min="70" max="250" placeholder="e.g. 118" /></div>
+              <div class="field"><label for="sbp">Systolic blood pressure (mmHg)</label><input required id="sbp" type="number" min="70" max="250" placeholder="e.g. 118" /></div>
 
-              <div class="field"><label for="dbp">Diastolic blood pressure (mmHg)</label><input id="dbp" type="number" min="40" max="150" placeholder="e.g. 76" /></div>
+              <div class="field"><label for="dbp">Diastolic blood pressure (mmHg)</label><input required id="dbp" type="number" min="40" max="150" placeholder="e.g. 76" /></div>
 
-              <div class="field"><label for="glucose">Fasting blood glucose (mg/dL)</label><input id="glucose" type="number" min="30" max="600" placeholder="Optional" /></div>
+              <div class="field"><label for="glucose">Fasting blood glucose (mg/dL)</label><input required id="glucose" type="number" min="30" max="600" placeholder="Enter value" /></div>
 
-              <div class="field"><label for="hdl">HDL cholesterol (mg/dL)</label><input id="hdl" type="number" min="5" max="200" placeholder="Optional" /></div>
+              <div class="field"><label for="hdl">HDL cholesterol (mg/dL)</label><input required id="hdl" type="number" min="5" max="200" placeholder="Enter value" /></div>
 
-              <div class="field"><label for="triglycerides">Triglycerides (mg/dL)</label><input id="triglycerides" type="number" min="10" max="2000" placeholder="Optional" /></div>
+              <div class="field"><label for="triglycerides">Triglycerides (mg/dL)</label><input required id="triglycerides" type="number" min="10" max="2000" placeholder="Enter value" /></div>
 
-              <div class="field"><label for="known">Previously diagnosed with diabetes, hypertension, or dyslipidaemia?</label><select id="known"><option value="0">No</option><option value="1">Yes</option><option value="2">Unsure</option></select></div>
+              <div class="field"><label for="known">Previously diagnosed with diabetes, hypertension, or dyslipidaemia?</label><select id="known" required><option value="" selected disabled>Select one option</option><option value="0">No</option><option value="1">Yes</option><option value="2">Unsure</option></select></div>
 
             </div>
 
@@ -882,7 +882,7 @@
 
             <h3>Your summary will appear here</h3>
 
-            <p>Complete the assessment and select “Generate screening summary”. You can leave laboratory fields blank.</p>
+            <p>Complete every field in the assessment and wearable sections to generate your screening summary.</p>
 
           </div>
 
@@ -1559,6 +1559,3 @@ function sendAssessmentEmail(data) {
 </body>
 
 </html>
-
-
-
